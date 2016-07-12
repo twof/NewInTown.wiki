@@ -72,24 +72,24 @@ The user will first be met with an introduction letting them know what the app i
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Plan 
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* I want to have a list, detail, and chatroom done
 
 #### Week 3
-* [goals for the week]
+* Make sure all the features work properly. Work through bugs and start on design
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Finish design and tweak things to look better
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Maybe add other event services
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Decide what the final build is going to be
 
 [Back to top ^](#)
