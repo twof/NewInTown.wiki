@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+The goal of NewInTown is to connect people to others with similar interests, especially those who have recently moved to a new area and are looking to meet others in a similar situation.
 
 #### Audience
-[who is this app targeting?]
+People who want to meet other people with similar interests.
 
 #### Experience
-[how will your users interact with this app?]
+The user will first be met with an introduction letting them know what the app is about. After the introduction they will be asked to login or sign up to NewInTown(or Eventbrite?). If they choose to signup, they will be taken through the usual signup flow (username, email, password, etc./Facebook) after which they should be able to immediately be able to log in using their new credentials. Upon login, the user will see a list of events based on a default set of filters (any event within the next week and 20 miles of the user's location). These filters can be altered by the user at any time. Once the user selects an event, they will see further details about the event and be able to sign up/purchase tickets for the event. Should they choose to go, they will be given access to a chatroom with other future attendees. The idea is that once they are in the chatroom, they will talk to each other and organize to meet up at the event.
 
 [Back to top ^](#)
 
