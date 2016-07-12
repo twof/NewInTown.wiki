@@ -35,21 +35,33 @@ The user will first be met with an introduction letting them know what the app i
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Log in
+* Event list
+* Event detail
+* Chat room
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Parse on Heroku
+* Eventbrite API
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * EventCardViewCell
 * View Controllers
-  * [list all view controllers you will need]
+  * NearbyEventsViewTableController
+  * EventDetailViewController
+  * EventChatroomViewController
 * Other Classes
-  * [list any other classes you will need]
+  * Event Model
+  * EventHelper
+  * ParseLoginHelper
+  * ErrorHandling
+  * Keys
 
 #### Data models
-* [list all Parse data models your app will need]
+* User
+* Chatroom
+* Message
 
 [Back to top ^](#)
 
